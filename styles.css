@@ -1,0 +1,78 @@
+/*OpenAI. (2025, February 6). Chose a nice font for my website. ChatGPT.*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Merriweather:wght@700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #3498db;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1,
+h2 {
+    font-family: 'Merriweather', serif;
+    color: #2c3e50;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 20px;
+}
+
+a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #1abc9c;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.navbar {
+    background-color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.navbar a {
+    color: #2980b9;
+    margin: 0 10px;
+}
+
+.navbar a:hover {
+    color: #1abc9c;
+}
+
+main {
+    padding: 20px;
+}
+
+table {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    width: 100%;
+}
+
+table th,
+table td {
+    padding: 8px;
+    text-align: left;
+}
